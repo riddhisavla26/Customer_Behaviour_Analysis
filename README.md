@@ -1,1 +1,2 @@
 # Customer_Behaviour_Analysis
+This project analyzes customer purchasing behavior using SQL, Python, and Power BI. The dataset was loaded into MySQL for querying, where key business insights related to revenue, customer segments, discounts, subscriptions, and product performance were extracted. The results were further explored and visualized to understand customer trends and support data-driven decision making.
